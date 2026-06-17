@@ -12,6 +12,7 @@ class proceduralenemy(pygame.sprite.Sprite):
 
         self.image = self.frames_f[0]
         self.rect = self.image.get_rect()
+        self.mask = pygame.mask.from_surface(self.image)
  
         self.spawn = random.choice(["left","right"])
         self.end = random.choice(["left","right"])
